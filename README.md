@@ -1,4 +1,4 @@
-# 桐乡技师学院学校建模 v37
+# 桐乡技师学院学校建模 v38
 
 按校园平面图和参考视频帧逐项对照重建的 3D 模型（Blender / GLB）。
 
@@ -13,8 +13,8 @@
 ## 内容
 
 - 渲染图：航拍 `aerial.png`、俯视对位 `plan.png`、入口 `ref2.png`、侧面 `ref3.png`、对照图 `compare.jpg`
-- 对照说明：`对照说明-v37.md`
-- 模型大文件在 Release 下载：`school_v37.blend`（约273MB）、`school_v37.glb`（约193MB）、渲染包 zip
+- 对照说明：`对照说明-v38.md`
+- 模型大文件在 Release 下载：`school_v38.blend`（约273MB）、`school_v38.glb`（约193MB）、渲染包 zip
 
 ## 布局要点
 
